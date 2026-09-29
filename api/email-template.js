@@ -1,4 +1,4 @@
-const LOGO_URL = "https://ayodev.tech/assets/ayodele-personal-logo.png";
+const LOGO_URL = "https://www.ayodev.tech/assets/ayodele-personal-logo.png";
 
 const renderEmail = ({ eyebrow, title, lead, children, footer = "Ayodev.tech - Clean code, thoughtful product delivery." }) => `<!doctype html>
 <html>
