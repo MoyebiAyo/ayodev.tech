@@ -14,7 +14,7 @@
 
 ## Site Partials
 
-The sitewide header lives in `partials/site-header.html` and is injected into every page between `<!-- site-header:start -->` and `<!-- site-header:end -->` markers.
+The sitewide header and footer live in `partials/site-header.html` and `partials/site-footer.html`. Each is injected into every page between its `<!-- name:start -->` and `<!-- name:end -->` markers.
 
 - After editing any file in `partials/`, run `node scripts/sync-partials.js` to update all pages, then commit both the partial and the pages together.
 - Run `node scripts/sync-partials.js --check` to detect pages that drifted from the partials (exits 1 if out of sync).

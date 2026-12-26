@@ -1,53 +1,26 @@
-<header class="site-nav" aria-label="Primary navigation">
-  <a class="brand" href="/" aria-label="Ayodele home">
-    <img src="/assets/ayodele-personal-logo.png" alt="ayodev.tech logo" />
-    <span>ayodev.tech</span>
+<a class="skip-link" href="#top">Skip to content</a>
+<header class="site-nav" data-site-nav>
+  <a class="brand" href="/" aria-label="Ayodele, home">
+    <svg viewBox="-222 -255 444 511" aria-hidden="true"><path fill-rule="evenodd" d="M0-221.4a221.4 221.4 0 1 0 0 442.8a221.4 221.4 0 1 0 0-442.8zM0-114.3a114.3 114.3 0 1 1 0 228.6a114.3 114.3 0 1 1 0-228.6z"/><path d="M80.5-247.2 221.5-253.2V-117.2zM221.5 125.8V254.8L80.5 248.8z"/></svg>
+    <span>Ayodele</span>
   </a>
-  <nav aria-label="Page menu shortcut"></nav>
-  <div class="nav-actions" aria-label="Social and page links">
-    <div class="nav-menu" data-nav-menu>
-      <button class="hamburger-button" type="button" aria-label="Open page menu" aria-expanded="false" aria-controls="page-menu" data-menu-toggle>
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-        <span aria-hidden="true"></span>
-      </button>
-      <div class="page-menu" id="page-menu" hidden data-menu-panel>
-        <div>
-          <b>Main</b>
-          <a href="/">Home</a>
-          <a href="/#about">About</a>
-          <a href="/#services">Services</a>
-          <a href="/#projects">Projects</a>
-          <a href="/#showcase">Project showcase</a>
-          <a href="/#pricing">Pricing</a>
-          <a href="/#hire">Hire</a>
-        </div>
-        <div>
-          <b>Services</b>
-          <a href="/website-design-nigeria/">Website design in Nigeria</a>
-          <a href="/portfolio-website-design/">Portfolio website design</a>
-          <a href="/business-website-design/">Business website design</a>
-          <a href="/web-app-development/">Web app development</a>
-          <a href="/ai-product-development/">AI product development</a>
-        </div>
-        <div>
-          <b>Projects</b>
-          <a href="/projects/eventpass/">EventPass</a>
-          <a href="/projects/zahthic/">Zahthic Healthcare</a>
-          <a href="/projects/philsanconstruct/">Philsan Construct</a>
-        </div>
-        <div>
-          <b>Guides</b>
-          <a href="/guides/website-cost-nigeria/">Website cost in Nigeria</a>
-          <a href="/guides/portfolio-website-checklist/">Portfolio website checklist</a>
-          <a href="/guides/website-vs-web-app/">Website vs web app</a>
-          <a href="/guides/hiring-website-designer/">Hiring a website designer</a>
-          <a href="/intake.html">Project intake</a>
-        </div>
-      </div>
-    </div>
-    <a href="https://github.com/MoyebiAyo" aria-label="GitHub"><img src="/assets/logos/github.svg" alt="GitHub logo" /></a>
-    <a href="https://web.facebook.com/moyebi.ayodele/" aria-label="Facebook"><img src="/assets/logos/facebook.svg" alt="Facebook logo" /></a>
-    <a href="https://www.instagram.com/ayothedesigner_/" aria-label="Instagram"><img src="/assets/logos/instagram.svg" alt="Instagram logo" /></a>
-  </div>
+  <nav class="nav-links" aria-label="Main">
+    <a href="/work/">Work</a>
+    <a href="/posters/">Posters</a>
+    <a href="/services/">Services</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>Menu</button>
 </header>
+<div class="site-menu" id="site-menu" role="dialog" aria-modal="true" aria-label="Site menu" hidden data-menu-panel>
+  <button class="menu-button menu-close" type="button" data-menu-close>Close</button>
+  <nav class="menu-main" aria-label="Pages">
+    <a href="/work/">Work</a>
+    <a href="/posters/">Posters</a>
+    <a href="/services/">Services</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+  </nav>
+  <p class="menu-contact"><a href="https://wa.me/2348078933943" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="mailto:me@ayodev.tech">me@ayodev.tech</a></p>
+</div>
