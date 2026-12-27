@@ -161,8 +161,8 @@ var Line = (() => {
     if (m.hero) {
       const R = Math.min(m.hero.w * .42, m.hero.h * .46, 300);
       const cx = m.hero.x + m.hero.w * .47, cy = m.hero.y + m.hero.h * .5;
-      const raw = tangle(cx, cy, R, lane, m.hero.y + m.hero.h * 1.02, m.hero.bottom), loose = resample(raw, 420);
-      const taut = resample([[lane, m.hero.y - 40], [lane, m.hero.bottom]], 420);
+      const raw = tangle(cx, cy, R, lane, m.hero.y + m.hero.h * 1.02, m.hero.bottom), loose = resample(raw, 760);
+      const taut = resample([[lane, m.hero.y - 40], [lane, m.hero.bottom]], 760);
       hero = { raw, loose, taut };
       y = m.hero.bottom;
     }
