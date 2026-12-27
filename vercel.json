@@ -4,6 +4,11 @@
       "source": "/robot.txt",
       "destination": "/robots.txt",
       "permanent": true
+    },
+    {
+      "source": "/posters/:path*",
+      "destination": "https://ayo.mousetech.app/",
+      "permanent": true
     }
   ],
   "headers": [

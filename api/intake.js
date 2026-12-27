@@ -1,5 +1,5 @@
 const OWNER_EMAIL = "me@ayodev.tech";
-const FROM_EMAIL = "Ayodev.tech <amin@ayodev.tech>";
+const FROM_EMAIL = "Ayodev.tech <admin@ayodev.tech>";
 const { detailRow, detailTable, renderEmail } = require("./email-template");
 
 const labels = {

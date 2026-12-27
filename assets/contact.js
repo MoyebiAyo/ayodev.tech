@@ -4,6 +4,7 @@
   if (!form) return;
   const status = form.querySelector("[data-hire-status]");
   const button = form.querySelector("button[type='submit']");
+  const label = button.textContent;
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -24,7 +25,7 @@
       status.textContent = error instanceof TypeError ? "Your brief didn't send. Check your connection, or message me on WhatsApp." : error.message;
     } finally {
       button.disabled = false;
-      button.textContent = "Send project brief";
+      button.textContent = label;
     }
   });
 })();
