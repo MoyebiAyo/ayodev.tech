@@ -6,7 +6,12 @@
       "permanent": true
     },
     {
-      "source": "/posters/:path*",
+      "source": "/posters",
+      "destination": "https://ayo.mousetech.app/",
+      "permanent": true
+    },
+    {
+      "source": "/posters/(.*)",
       "destination": "https://ayo.mousetech.app/",
       "permanent": true
     }
